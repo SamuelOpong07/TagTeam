@@ -1,0 +1,12 @@
+RewriteEngine On
+
+# Block hidden files (.env, .git, etc.)
+RewriteRule "(^|/)\." - [F]
+
+# Let API and existing static assets pass through directly
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Route SPA paths to React index.html
+RewriteRule ^ index.html [L]

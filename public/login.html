@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TagTeam — Sign In</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">TT</div>
+      <span class="brand-name">TagTeam</span>
+    </div>
+
+    <nav aria-label="Primary Navigation">
+      <ul class="nav-links">
+        <li><a href="index.html">Dashboard</a></li>
+        <li><a href="scope.html">Scope of Work</a></li>
+        <li><a href="team.html">Team &amp; Tasks</a></li>
+        <li><a href="reports.html">Daily Reports</a></li>
+        <li><a href="client.html">Client Portal</a></li>
+        <li><a href="login.html" class="active">Sign In</a></li>
+      </ul>
+    </nav>
+
+    <div class="sidebar-footer">
+      <strong>Role-Based Access</strong><br>
+      Lead &bull; Member &bull; Client
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="page-header">
+      <div>
+        <h1>Sign In to TagTeam</h1>
+        <p class="subtitle">Log in as a Project Lead, Team Member, or Client to access your permissions.</p>
+      </div>
+    </header>
+
+    <div id="auth-message" class="card" style="display:none; margin-bottom: 20px;"></div>
+
+    <section class="grid grid-2">
+      <article class="card">
+        <h2>Sign In</h2>
+        <form id="login-form" class="form-stack">
+          <div class="form-group">
+            <label for="login-email">Email</label>
+            <input id="login-email" type="text" placeholder="samuel@tagteam.local" required>
+          </div>
+          <div class="form-group">
+            <label for="login-password">Password</label>
+            <input id="login-password" type="password" placeholder="password123" required style="width:100%;padding:9px 12px;border:1px solid var(--border);border-radius:8px;font:inherit;">
+          </div>
+          <div>
+            <button type="submit" class="btn">Sign In</button>
+          </div>
+        </form>
+
+        <div style="margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--border);">
+          <p class="stat-label">Quick Demo Accounts (password: <code>password123</code>)</p>
+          <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:8px;">
+            <button type="button" class="btn btn-secondary demo-fill" data-email="samuel@tagteam.local">Project Lead</button>
+            <button type="button" class="btn btn-secondary demo-fill" data-email="marcus@tagteam.local">Team Member</button>
+            <button type="button" class="btn btn-secondary demo-fill" data-email="client@oakridge.local">Client</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>Create Account</h2>
+        <form id="register-form" class="form-stack">
+          <div class="form-group">
+            <label for="reg-name">Full Name</label>
+            <input id="reg-name" type="text" placeholder="e.g., Alex T." required>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="reg-role">Job Title / Duty</label>
+              <input id="reg-role" type="text" placeholder="e.g., Site Engineer" required>
+            </div>
+            <div class="form-group">
+              <label for="reg-access">Access Level</label>
+              <select id="reg-access">
+                <option value="member">Team Member</option>
+                <option value="lead">Project Lead</option>
+                <option value="client">Client</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="reg-email">Email</label>
+            <input id="reg-email" type="text" placeholder="alex@company.com" required>
+          </div>
+          <div class="form-group">
+            <label for="reg-password">Password (min 6 chars)</label>
+            <input id="reg-password" type="password" required style="width:100%;padding:9px 12px;border:1px solid var(--border);border-radius:8px;font:inherit;">
+          </div>
+          <div>
+            <button type="submit" class="btn">Register &amp; Sign In</button>
+          </div>
+        </form>
+      </article>
+    </section>
+  </main>
+
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>

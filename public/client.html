@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TagTeam — Client Portal</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">TT</div>
+      <span class="brand-name">TagTeam</span>
+    </div>
+
+    <nav aria-label="Primary Navigation">
+      <ul class="nav-links">
+        <li><a href="index.html">Dashboard</a></li>
+        <li><a href="scope.html">Scope of Work</a></li>
+        <li><a href="team.html">Team &amp; Tasks</a></li>
+        <li><a href="reports.html">Daily Reports</a></li>
+        <li><a href="client.html" class="active">Client Portal</a></li>
+      </ul>
+    </nav>
+
+    <div class="sidebar-footer">
+      <strong>Client View</strong><br>
+      Oakridge Holdings Ltd.
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="page-header">
+      <div>
+        <h1>Client Progress Portal</h1>
+        <p class="subtitle">Live visibility into what has been completed, what is next, and direct Q&amp;A with the team.</p>
+      </div>
+      <span id="client-progress-badge" class="badge badge-progress">Project 62% Complete</span>
+    </header>
+
+    <section class="grid grid-2">
+      <article id="client-snapshot" class="card">
+        <h2>Project Snapshot</h2>
+        <p class="stat-label">Overall Progress</p>
+        <div class="progress-track">
+          <div class="progress-fill" style="width: 62%;"></div>
+        </div>
+        <p class="subtitle"><strong>Completed:</strong> Site Prep &amp; 75% of Structural/MEP Rough-In.</p>
+        <p class="subtitle"><strong>Up Next:</strong> Electrical inspection sign-off, then Interior Finishes.</p>
+        <p class="subtitle"><strong>Estimated Handover:</strong> February 14, 2027</p>
+      </article>
+
+      <article id="client-snapshot" class="card">
+        <h2>Ask a Question / Leave Feedback</h2>
+        <form id="client-feedback-form" class="form-stack" action="#" method="post">
+          <div class="form-group">
+            <label for="feedback-topic">Related Phase or Topic</label>
+            <input id="feedback-topic" name="topic" type="text" placeholder="e.g., Conference room lighting fixture" required>
+          </div>
+
+          <div class="form-group">
+            <label for="feedback-message">Question or Feedback</label>
+            <textarea id="feedback-message" name="message" placeholder="Write your question or feedback for the project team..." required></textarea>
+          </div>
+
+          <div>
+            <button type="submit" class="btn">Send to Team</button>
+          </div>
+        </form>
+      </article>
+    </section>
+
+    <section class="card">
+      <h2>Client Questions &amp; Team Responses</h2>
+      <ul id="client-feedback-list" class="clean-list">
+        <li class="list-item">
+          <div>
+            <strong>Client:</strong> Will the +2 day HVAC adjustment affect our February handover?
+            <p class="subtitle"><strong>Team Reply (Samuel A.):</strong> No major impact — interior finishes start in parallel on Monday.</p>
+          </div>
+          <span class="badge badge-done">Answered</span>
+        </li>
+        <li class="list-item">
+          <div>
+            <strong>Client:</strong> Can we review the acoustic partition material sample before installation?
+            <p class="subtitle"><strong>Status:</strong> Assigned to Grace M. for Friday walkthrough.</p>
+          </div>
+          <span class="badge badge-progress">Open</span>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>

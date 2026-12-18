@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TagTeam — Team &amp; Tasks</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">TT</div>
+      <span class="brand-name">TagTeam</span>
+    </div>
+
+    <nav aria-label="Primary Navigation">
+      <ul class="nav-links">
+        <li><a href="index.html">Dashboard</a></li>
+        <li><a href="scope.html">Scope of Work</a></li>
+        <li><a href="team.html" class="active">Team &amp; Tasks</a></li>
+        <li><a href="reports.html">Daily Reports</a></li>
+        <li><a href="client.html">Client Portal</a></li>
+      </ul>
+    </nav>
+
+    <div class="sidebar-footer">
+      <strong>Active Project</strong><br>
+      Oakridge Office Buildout
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="page-header">
+      <div>
+        <h1>Team &amp; Task Division</h1>
+        <p class="subtitle">Team members input their duties into one shared project, split cleanly by owner.</p>
+      </div>
+    </header>
+
+    <section class="grid grid-2">
+      <article class="card">
+        <h2>Add Duty / Task to Project</h2>
+        <form id="task-form" class="form-stack" action="#" method="post">
+          <div class="form-group">
+            <label for="task-title">Task / Duty Name</label>
+            <input id="task-title" name="task_title" type="text" placeholder="e.g., Install conference room lighting" required>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="task-owner">Assigned Team Member</label>
+              <select id="task-owner" name="assignee">
+                <option value="Samuel A.">Samuel A. (Project Lead)</option>
+                <option value="Marcus O.">Marcus O. (Electrical)</option>
+                <option value="Daniel K.">Daniel K. (HVAC / Mechanical)</option>
+                <option value="Grace M.">Grace M. (Interiors)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="task-due">Due Date</label>
+              <input id="task-due" name="due_date" type="date" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="task-phase">Phase</label>
+              <select id="task-phase" name="phase">
+                <option value="Phase 1">Phase 1</option>
+                <option value="Phase 2" selected>Phase 2</option>
+                <option value="Phase 3">Phase 3</option>
+                <option value="Phase 4">Phase 4</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="task-priority">Priority</label>
+              <select id="task-priority" name="priority">
+                <option value="Normal">Normal</option>
+                <option value="High">High</option>
+                <option value="Critical">Critical Path</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <button type="submit" class="btn">Add Task to Project</button>
+          </div>
+        </form>
+      </article>
+
+      <article class="card">
+        <h2>Project Team Roster</h2>
+        <ul id="team-roster-list" class="clean-list">
+          <li class="list-item">
+            <div>
+              <strong>Samuel A.</strong> &mdash; Project Lead
+              <p class="subtitle">3 active tasks &bull; Daily report submitted today</p>
+            </div>
+            <span class="badge badge-done">On Track</span>
+          </li>
+          <li class="list-item">
+            <div>
+              <strong>Marcus O.</strong> &mdash; Electrical Lead
+              <p class="subtitle">4 active tasks &bull; 1 critical deadline tomorrow</p>
+            </div>
+            <span class="badge badge-critical">1 Critical</span>
+          </li>
+          <li class="list-item">
+            <div>
+              <strong>Daniel K.</strong> &mdash; HVAC &amp; Mechanical
+              <p class="subtitle">2 active tasks &bull; Waiting on revised layout</p>
+            </div>
+            <span class="badge badge-warning">At Risk</span>
+          </li>
+          <li class="list-item">
+            <div>
+              <strong>Grace M.</strong> &mdash; Interior Finishes
+              <p class="subtitle">2 active tasks &bull; Ready for Phase 3 handoff</p>
+            </div>
+            <span class="badge badge-progress">Active</span>
+          </li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="card">
+      <div class="page-header" style="margin-bottom: 14px;">
+        <h2>Divided Tasks by Team Member</h2>
+        <div class="form-group" style="min-width: 220px;">
+          <label for="member-filter">Filter by Member</label>
+          <select id="member-filter">
+            <option value="ALL">All Team Members (Master View)</option>
+            <option value="Samuel A.">Samuel A. (Project Lead)</option>
+            <option value="Marcus O.">Marcus O. (Electrical)</option>
+            <option value="Daniel K.">Daniel K. (HVAC / Mechanical)</option>
+            <option value="Grace M.">Grace M. (Interiors)</option>
+          </select>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Member</th>
+              <th>Assigned Task</th>
+              <th>Phase</th>
+              <th>Priority</th>
+              <th>Due Date</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="team-tasks-body">
+            <tr>
+              <td>Marcus O.</td>
+              <td>Electrical panel inspection sign-off</td>
+              <td>Phase 2</td>
+              <td><span class="badge badge-critical">Critical</span></td>
+              <td>Dec 18</td>
+              <td>80% Complete</td>
+            </tr>
+            <tr>
+              <td>Daniel K.</td>
+              <td>Finalize HVAC ducting layout revision</td>
+              <td>Phase 2</td>
+              <td><span class="badge badge-warning">High</span></td>
+              <td>Dec 20</td>
+              <td>60% Complete</td>
+            </tr>
+            <tr>
+              <td>Grace M.</td>
+              <td>Partition framing &amp; acoustic insulation</td>
+              <td>Phase 3</td>
+              <td><span class="badge badge-progress">Normal</span></td>
+              <td>Jan 06</td>
+              <td>35% Complete</td>
+            </tr>
+            <tr>
+              <td>Samuel A.</td>
+              <td>Weekly client progress walkthrough</td>
+              <td>Phase 2</td>
+              <td><span class="badge badge-progress">Normal</span></td>
+              <td>Dec 21</td>
+              <td>Scheduled</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>

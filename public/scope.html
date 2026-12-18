@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TagTeam — Scope of Work</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">TT</div>
+      <span class="brand-name">TagTeam</span>
+    </div>
+
+    <nav aria-label="Primary Navigation">
+      <ul class="nav-links">
+        <li><a href="index.html">Dashboard</a></li>
+        <li><a href="scope.html" class="active">Scope of Work</a></li>
+        <li><a href="team.html">Team &amp; Tasks</a></li>
+        <li><a href="reports.html">Daily Reports</a></li>
+        <li><a href="client.html">Client Portal</a></li>
+      </ul>
+    </nav>
+
+    <div class="sidebar-footer">
+      <strong>Active Project</strong><br>
+      Oakridge Office Buildout
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="page-header">
+      <div>
+        <h1>Scope of Work &amp; Documentation</h1>
+        <p class="subtitle">Upload project briefs and documentation to define deliverables from start to finish.</p>
+      </div>
+    </header>
+
+    <section class="grid grid-2">
+      <article class="card">
+        <h2>Add Scope Documentation</h2>
+        <form id="scope-form" class="form-stack" action="#" method="post" enctype="multipart/form-data">
+          <div class="form-group">
+            <label for="doc-title">Document Title</label>
+            <input id="doc-title" name="doc_title" type="text" placeholder="e.g., Phase 2 Electrical &amp; HVAC Spec" required>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="doc-phase">Linked Phase</label>
+              <select id="doc-phase" name="phase">
+                <option value="Phase 1">Phase 1 — Scope &amp; Prep</option>
+                <option value="Phase 2" selected>Phase 2 — Structural &amp; MEP</option>
+                <option value="Phase 3">Phase 3 — Interior Finishes</option>
+                <option value="Phase 4">Phase 4 — Final QA &amp; Handover</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="target-date">Target Milestone Date</label>
+              <input id="target-date" name="target_date" type="date" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="scope-file">Upload Documentation (PDF, DOCX, Image)</label>
+            <input id="scope-file" name="scope_file" type="file" accept=".pdf,.doc,.docx,.png,.jpg,.jpeg">
+          </div>
+
+          <div class="form-group">
+            <label for="scope-notes">Key Deliverables &amp; Requirements</label>
+            <textarea id="scope-notes" name="scope_notes" placeholder="Summarize what must be completed for this part of the scope..."></textarea>
+          </div>
+
+          <div>
+            <button type="submit" class="btn">Save Scope Document</button>
+          </div>
+        </form>
+      </article>
+
+      <article class="card">
+        <h2>Uploaded Scope Documents</h2>
+        <ul id="scope-docs-list" class="clean-list">
+          <li class="list-item">
+            <div>
+              <strong>Master_Scope_of_Work_v2.pdf</strong>
+              <p class="subtitle">Uploaded Nov 05 &bull; Covers all 4 project phases</p>
+            </div>
+            <span class="badge badge-done">Approved</span>
+          </li>
+          <li class="list-item">
+            <div>
+              <strong>MEP_Drawings_RevB.pdf</strong>
+              <p class="subtitle">Uploaded Nov 28 &bull; Phase 2 Electrical &amp; HVAC</p>
+            </div>
+            <span class="badge badge-progress">Active</span>
+          </li>
+          <li class="list-item">
+            <div>
+              <strong>Interior_Finishes_Schedule.docx</strong>
+              <p class="subtitle">Uploaded Dec 10 &bull; Phase 3 Materials &amp; Fixtures</p>
+            </div>
+            <span class="badge badge-warning">Pending Review</span>
+          </li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="card">
+      <h2>Structured Scope Breakdown</h2>
+      <ol id="scope-breakdown-list" class="clean-list">
+        <li class="list-item">
+          <div>
+            <strong>Phase 1: Scope &amp; Site Preparation</strong>
+            <p class="subtitle">Permits, baseline measurements, demolition, and safety setup.</p>
+          </div>
+          <span class="badge badge-done">Completed</span>
+        </li>
+        <li class="list-item">
+          <div>
+            <strong>Phase 2: Structural &amp; MEP Rough-In</strong>
+            <p class="subtitle">Electrical conduits, panel inspection, HVAC ducting, and plumbing rough-in.</p>
+          </div>
+          <span class="badge badge-progress">In Progress</span>
+        </li>
+        <li class="list-item">
+          <div>
+            <strong>Phase 3: Interior Finishes &amp; Fixtures</strong>
+            <p class="subtitle">Drywall, acoustic partitions, lighting, flooring, and paint.</p>
+          </div>
+          <span class="badge badge-warning">Starting</span>
+        </li>
+        <li class="list-item">
+          <div>
+            <strong>Phase 4: Final QA &amp; Client Handover</strong>
+            <p class="subtitle">Punch-list walkthrough, client sign-off, and final documentation.</p>
+          </div>
+          <span class="badge">Planned</span>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>

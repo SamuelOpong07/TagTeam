@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TagTeam — Project Dashboard</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">TT</div>
+      <span class="brand-name">TagTeam</span>
+    </div>
+
+    <nav aria-label="Primary Navigation">
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Dashboard</a></li>
+        <li><a href="scope.html">Scope of Work</a></li>
+        <li><a href="team.html">Team &amp; Tasks</a></li>
+        <li><a href="reports.html">Daily Reports</a></li>
+        <li><a href="client.html">Client Portal</a></li>
+      </ul>
+    </nav>
+
+    <div class="sidebar-footer">
+      <strong>Active Project</strong><br>
+      Oakridge Office Buildout
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="page-header">
+      <div>
+        <h1>Oakridge Office Buildout</h1>
+        <p class="subtitle">Start-to-finish progress, critical deadlines, and live status from daily team reports.</p>
+      </div>
+      <a href="reports.html" class="btn">+ Log Daily Report</a>
+    </header>
+
+    <section id="dashboard-metrics" class="grid grid-4" aria-label="Project Metrics">
+      <article class="card">
+        <p class="stat-label">Overall Completion</p>
+        <p class="stat-value">62%</p>
+        <div class="progress-track">
+          <div class="progress-fill" style="width: 62%;"></div>
+        </div>
+        <p class="stat-note">18 of 29 deliverables done</p>
+      </article>
+
+      <article class="card">
+        <p class="stat-label">Work Remaining</p>
+        <p class="stat-value">11 Tasks</p>
+        <p class="stat-note">3 phases left before handover</p>
+      </article>
+
+      <article class="card">
+        <p class="stat-label">Critical Items</p>
+        <p class="stat-value">2</p>
+        <p class="stat-note">Require action within 48 hours</p>
+      </article>
+
+      <article class="card">
+        <p class="stat-label">Projected Finish</p>
+        <p class="stat-value">Feb 14</p>
+        <p class="stat-note"><span class="badge badge-warning">+2 days slip</span></p>
+      </article>
+    </section>
+
+    <section class="grid grid-2">
+      <article class="card">
+        <h2>Critical Path — Needs Immediate Action</h2>
+        <ul id="critical-list" class="clean-list">
+          <li class="list-item critical">
+            <div>
+              <strong>Electrical panel inspection sign-off</strong>
+              <p class="subtitle">Assigned to: <em>Marcus O.</em> &bull; Blocks dry-wall closure</p>
+            </div>
+            <span class="badge badge-critical">Due Tomorrow</span>
+          </li>
+          <li class="list-item critical">
+            <div>
+              <strong>Finalize HVAC ducting layout revision</strong>
+              <p class="subtitle">Assigned to: <em>Daniel K.</em> &bull; Flagged in yesterday's report</p>
+            </div>
+            <span class="badge badge-warning">Due Dec 20</span>
+          </li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>Done vs. Remaining Phases</h2>
+        <ul id="phase-list" class="clean-list">
+          <li class="list-item">
+            <div>
+              <strong>1. Scope &amp; Site Preparation</strong>
+              <div class="progress-track"><div class="progress-fill success" style="width: 100%;"></div></div>
+            </div>
+            <span class="badge badge-done">Done</span>
+          </li>
+          <li class="list-item">
+            <div>
+              <strong>2. Structural &amp; MEP Rough-In</strong>
+              <div class="progress-track"><div class="progress-fill" style="width: 75%;"></div></div>
+            </div>
+            <span class="badge badge-progress">75%</span>
+          </li>
+          <li class="list-item">
+            <div>
+              <strong>3. Interior Finishes &amp; Fixtures</strong>
+              <div class="progress-track"><div class="progress-fill warning" style="width: 20%;"></div></div>
+            </div>
+            <span class="badge badge-warning">20%</span>
+          </li>
+          <li class="list-item">
+            <div>
+              <strong>4. Final QA &amp; Client Handover</strong>
+              <div class="progress-track"><div class="progress-fill" style="width: 0%;"></div></div>
+            </div>
+            <span class="badge">Not Started</span>
+          </li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="card">
+      <h2>Master Project Timeline</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Task</th>
+              <th>Owner</th>
+              <th>Phase</th>
+              <th>Due Date</th>
+              <th>Progress</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="timeline-body">
+            <tr>
+              <td>Site survey &amp; baseline scope sign-off</td>
+              <td>Samuel A.</td>
+              <td>Phase 1</td>
+              <td>Nov 12</td>
+              <td>100%</td>
+              <td><span class="badge badge-done">Completed</span></td>
+            </tr>
+            <tr>
+              <td>Electrical panel inspection sign-off</td>
+              <td>Marcus O.</td>
+              <td>Phase 2</td>
+              <td>Dec 18</td>
+              <td>80%</td>
+              <td><span class="badge badge-critical">Critical</span></td>
+            </tr>
+            <tr>
+              <td>HVAC ducting revision &amp; pressure test</td>
+              <td>Daniel K.</td>
+              <td>Phase 2</td>
+              <td>Dec 20</td>
+              <td>60%</td>
+              <td><span class="badge badge-warning">At Risk</span></td>
+            </tr>
+            <tr>
+              <td>Partition framing &amp; acoustic insulation</td>
+              <td>Grace M.</td>
+              <td>Phase 3</td>
+              <td>Jan 06</td>
+              <td>35%</td>
+              <td><span class="badge badge-progress">In Progress</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+.git
+.env
+frontend/node_modules
+frontend/dist
+services/analyzer/__pycache__
+services/analyzer/.venv
+public/uploads/*

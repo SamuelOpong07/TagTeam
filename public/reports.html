@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TagTeam — Daily Reports</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">TT</div>
+      <span class="brand-name">TagTeam</span>
+    </div>
+
+    <nav aria-label="Primary Navigation">
+      <ul class="nav-links">
+        <li><a href="index.html">Dashboard</a></li>
+        <li><a href="scope.html">Scope of Work</a></li>
+        <li><a href="team.html">Team &amp; Tasks</a></li>
+        <li><a href="reports.html" class="active">Daily Reports</a></li>
+        <li><a href="client.html">Client Portal</a></li>
+      </ul>
+    </nav>
+
+    <div class="sidebar-footer">
+      <strong>Active Project</strong><br>
+      Oakridge Office Buildout
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="page-header">
+      <div>
+        <h1>Daily Reports &amp; Timeline Updates</h1>
+        <p class="subtitle">Every assignee logs daily progress so TagTeam updates timelines and flags critical items.</p>
+      </div>
+    </header>
+
+    <section class="grid grid-2">
+      <article class="card">
+        <h2>Submit Today's Report</h2>
+        <form id="daily-report-form" class="form-stack" action="#" method="post">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="report-member">Team Member</label>
+              <select id="report-member" name="member">
+                <option value="Marcus O.">Marcus O.</option>
+                <option value="Daniel K.">Daniel K.</option>
+                <option value="Grace M.">Grace M.</option>
+                <option value="Samuel A.">Samuel A.</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="report-date">Report Date</label>
+              <input id="report-date" name="report_date" type="date" value="2026-12-17" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="report-task">Assigned Task</label>
+            <select id="report-task" name="task">
+              <option value="Electrical panel inspection sign-off">Electrical panel inspection sign-off</option>
+              <option value="Finalize HVAC ducting layout revision">Finalize HVAC ducting layout revision</option>
+              <option value="Partition framing &amp; acoustic insulation">Partition framing &amp; acoustic insulation</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="report-percent">Updated Completion (%)</label>
+              <input id="report-percent" name="percent_complete" type="number" min="0" max="100" value="85" required>
+            </div>
+
+            <div class="form-group">
+              <label for="report-impact">Timeline Impact (Days)</label>
+              <input id="report-impact" name="timeline_impact" type="number" min="-10" max="30" value="0">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="work-done">Work Completed Today</label>
+            <textarea id="work-done" name="work_done" placeholder="Describe what was completed today..." required></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="blockers">Blockers / Critical Issues (Optional)</label>
+            <textarea id="blockers" name="blockers" placeholder="Flag anything that could delay the timeline..."></textarea>
+          </div>
+
+          <div>
+            <button type="submit" class="btn">Submit Daily Report</button>
+          </div>
+        </form>
+      </article>
+
+      <article class="card">
+        <h2>Recent Daily Reports</h2>
+        <ul id="recent-reports-list" class="clean-list">
+          <li class="list-item critical">
+            <div>
+              <strong>Marcus O.</strong> &mdash; Electrical panel inspection sign-off
+              <p class="subtitle">Dec 16 &bull; 80% done &bull; Blocker: Awaiting inspector slot tomorrow morning.</p>
+            </div>
+            <span class="badge badge-critical">+1 day risk</span>
+          </li>
+          <li class="list-item">
+            <div>
+              <strong>Daniel K.</strong> &mdash; HVAC ducting layout revision
+              <p class="subtitle">Dec 16 &bull; 60% done &bull; Updated north-wing clearance drawings.</p>
+            </div>
+            <span class="badge badge-warning">+1 day slip</span>
+          </li>
+          <li class="list-item">
+            <div>
+              <strong>Grace M.</strong> &mdash; Partition framing &amp; acoustic insulation
+              <p class="subtitle">Dec 16 &bull; 35% done &bull; East-side framing complete, on schedule.</p>
+            </div>
+            <span class="badge badge-done">On Track</span>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>
