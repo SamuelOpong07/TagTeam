@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: tagteam
+    runtime: docker
+    plan: free
+    envVars:
+      - key: MYSQL_URL
+        sync: false

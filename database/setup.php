@@ -12,7 +12,7 @@ try {
             sprintf('mysql:host=%s;port=%s;dbname=%s;charset=utf8mb4', $cfg['host'], $cfg['port'], $cfg['name']),
             $cfg['user'],
             $cfg['pass'],
-            [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION]
+            Config::pdoOptions($cfg)
         );
     } catch (PDOException $e) {
         // Local dev: create database if it doesn't exist yet
@@ -20,7 +20,7 @@ try {
             sprintf('mysql:host=%s;port=%s;charset=utf8mb4', $cfg['host'], $cfg['port']),
             $cfg['user'],
             $cfg['pass'],
-            [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION]
+            Config::pdoOptions($cfg)
         );
         $dbName = preg_replace('/[^a-zA-Z0-9_]/', '', $cfg['name']) ?: 'tagteam';
         $serverPdo->exec("CREATE DATABASE IF NOT EXISTS `{$dbName}` CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci");

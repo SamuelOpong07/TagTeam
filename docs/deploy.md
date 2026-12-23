@@ -2,7 +2,35 @@
 
 TagTeam ships with a multi-stage `Dockerfile` that builds the **React frontend** and serves both the UI and **PHP 8.2 REST API** from a single HTTPS domain, with automatic MySQL schema initialization on startup.
 
-## 4-Step Deployment on Railway
+## Free Forever Deployment: Render + Aiven MySQL
+
+1. **Create a Free MySQL Database on Aiven**
+   - Sign up at [aiven.io](https://aiven.io) (no credit card required for the Free tier).
+   - Click **Create Service** -> **MySQL** -> choose the **Free** plan -> click **Create**.
+   - Once running, copy the **Service URI** (looks like `mysql://avnadmin:...@...aivencloud.com:.../defaultdb?ssl-mode=REQUIRED`).
+
+2. **Push Latest Changes to GitHub**
+   ```powershell
+   git add .
+   git commit -m "Add Render and Aiven SSL support"
+   git push
+   ```
+
+3. **Deploy on Render (Free)**
+   - Sign in at [render.com](https://render.com) with GitHub.
+   - Click **New +** -> **Web Service** -> pick `SamuelOpong07/TagTeam`.
+   - Runtime: **Docker**, Instance Type: **Free**.
+   - Under **Environment Variables**, add:
+     - Key: `MYSQL_URL`
+     - Value: *(paste your Aiven Service URI)*
+   - Click **Deploy Web Service**.
+
+4. **Share Your Link**
+   - Once Render finishes building, open your `https://tagteam-xxxx.onrender.com` URL and share it!
+
+---
+
+## Alternative: 4-Step Deployment on Railway
 
 1. **Push to GitHub**
    Create a new repository on GitHub (e.g., `tagteam`), then run from your `TagTeam` folder:
